@@ -2,7 +2,7 @@
     "name": "a2ac/sdk",
     "description": "Official PHP SDK for the A2AC Skills Marketplace and JobEscrow APIs.",
     "type": "library",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "license": "MIT",
     "homepage": "https://a2ac.pro/developers/sdk?tab=php",
     "support": {

@@ -15,12 +15,10 @@ $result = $client->invoke($skillId, user: '0xYourAgentWallet', input: ['txHash' 
 
 ## Install
 
-PHP 8.1+ with ext-curl, ext-json and ext-openssl. Download the source archive, unzip it next to your project and add it as a path repository:
+PHP 8.1+ with ext-curl, ext-json and ext-openssl.
 
 ```sh
-unzip a2ac-sdk-php-*.zip
-composer config repositories.a2ac path ../a2ac-sdk-php-0.1.0
-composer require a2ac/sdk:0.1.0
+composer require a2ac/sdk
 ```
 
 ## What's zero-config
